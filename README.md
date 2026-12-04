@@ -2,9 +2,20 @@
 
 # Kuration MCP server
 
-Build, enrich and act on B2B company and people lists from your AI assistant.
+Data infrastructure for AI agents: build the B2B database that doesn't exist yet, then work it from the assistant you already use.
 
-Kuration builds prospect lists that off-the-shelf databases don't cover, with a focus on MENA, APAC and Africa. Connect your Kuration workspace and your assistant can build a company or people list from a source, add research and contact columns, filter, deduplicate and score rows, and push the result to your CRM or an outreach sequence. Everything runs inside your own workspace, under your sign-in.
+Off-the-shelf databases are thin outside the US and Europe. Kuration builds company and people data from the sources where it actually lives (government registries, trade show exhibitor lists, industry directories, maps, job boards and the open web), with a focus on MENA, APAC and Africa and on physical-trade sectors such as events, manufacturing and real estate.
+
+Connect your Kuration workspace and your assistant can:
+
+- **Build** a list from a source: a registry, a directory, a show, a map search, a file or any web page
+- **Research** every row with AI agents: answer any question about a company, with the source
+- **Find people and contacts**: decision makers, emails, phone numbers
+- **Clean and qualify**: filter, deduplicate, compare lists, score against your ideal customer profile
+- **Watch for change**: re-run columns on a schedule to catch hiring, news and job changes
+- **Act**: push to your CRM, start an outreach sequence, read and answer replies
+
+Everything runs inside your own workspace, under your sign-in.
 
 This repository holds the connection details for the hosted server. The server is remote: there is nothing to install or run.
 
